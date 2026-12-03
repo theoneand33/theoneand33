@@ -1,6 +1,2 @@
-## Hi there
-
-- I’m currently learning Javascript
-
-## 📈 GitHub Stats
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=theoneand33&show_icons=true&theme=dark)
+## Hi there I'm theoneand33
+- Currently working on [Ripple](https://github.com/theoneand33/Ripple) and [stremflif-rs](https://github.com/theoneand33/stremflix-rs)
